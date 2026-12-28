@@ -1,7 +1,7 @@
 # Food Accessibility Dashboard with Network Dataset Overlay
 
 **Location:** Birmingham, Alabama; contextual coverage in Jefferson County and nearby areas  
-**Temporal coverage:** Static accessibility assessment
+**Temporal coverage:** Static accessibility assessment  
 **Version:** 1.0  
 **Live dashboard:** [Open interactive dashboard](https://bopendata.github.io/food-desert-birmingham-dashboard/)  
 **B-OPEN:** [Birmingham Open-access Data Repository](https://github.com/bopendata)
